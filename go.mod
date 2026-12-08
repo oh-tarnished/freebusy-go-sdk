@@ -4,7 +4,7 @@ go 1.26.11
 
 require (
 	github.com/googleapis/gax-go/v2 v2.27.1
-	github.com/the-protobuf-project/resourcename v0.0.0-20260616190751-3e187a5d3da5
+	github.com/the-protobuf-project/resourcename v0.1.0
 	google.golang.org/api v0.317.0
 	google.golang.org/genproto v0.0.0-20261123191846-1e707ab9fbc2
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261123191846-1e707ab9fbc2
